@@ -6,7 +6,7 @@
 
 ## 定数
 
-定数は``constexpr``, ``static const``, ``enum``, ``enum class``があるがいずれも``dxle``名前空間に入れる。大文字と``_``のみを使用する
+定数は``constexpr``, ``static const``, ``enum``, ``enum class``があるがいずれも``dxle``名前空間ないしその下位の名前空間に入れる。大文字と``_``のみを使用する
 
 ## cv-qualifier
 
