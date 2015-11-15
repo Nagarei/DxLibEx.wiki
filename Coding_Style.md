@@ -1,3 +1,23 @@
+# 命名規則
+
+## #define
+
+``DXLE_``からはじめ、大文字と``_``のみを使用する
+
+## 定数
+
+定数は``constexpr``, ``static const``, ``enum``, ``enum class``があるがいずれも``dxle``名前空間に入れる。大文字と``_``のみを使用する
+
+## cv-qualifier
+
+### Reference
+
+``const T& v``のように書く。
+
+### Pointer
+
+議論中・・・
+
 # C++のテクニック
 
 ## SFINAE
