@@ -4,6 +4,12 @@
 
 ``DXLE_``からはじめ、大文字と数字と``_``のみを使用する
 
+## インクルードガード
+
+``DXLE_INC_(ルートから見たフォルダー名大文字)_H(PP)_``
+
+例：``./config/config.hpp``だったら``DXLE_INC_CONFIG_CONFIG_HPP_``
+
 ## 定数
 
 定数は``constexpr``, ``static const``, ``enum``, ``enum class``があるがいずれも``dxle``名前空間ないしその下位の名前空間に入れる。大文字と数字と``_``のみを使用する
