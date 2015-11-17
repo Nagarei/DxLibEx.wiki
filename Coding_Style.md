@@ -6,9 +6,17 @@
 
 ## インクルードガード
 
-``DXLE_INC_(ルートから見たフォルダー名大文字)_H(PP)_``
+``DXLE_INC_(ルートから見たフォルダー名大文字)_(ファイル名大文字)_H(PP)_``
+のように。``#pragma once``は使わない。
 
-例：``./config/config.hpp``だったら``DXLE_INC_CONFIG_CONFIG_HPP_``
+例：``./config/config.hpp``だったら
+
+```cpp
+#ifndef DXLE_INC_CONFIG_CONFIG_HPP_
+#define DXLE_INC_CONFIG_CONFIG_HPP_
+//中略
+#endif //DXLE_INC_CONFIG_CONFIG_HPP_
+```
 
 ## 定数
 
