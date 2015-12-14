@@ -32,6 +32,26 @@
 
 ``const T* v``のように書く。``T const * const * const``とかなる場合は考えない。(ポインタを使わない)
 
+## 括弧
+
+### if,for,whileの括弧の位置
+
+```cpp
+if (...) {
+     ...
+}
+```
+
+### 関数定義時の括弧の位置
+
+```cpp
+void f()
+{
+  //do something
+}
+void g(){}
+```
+
 # C++のテクニック
 
 ## SFINAE
