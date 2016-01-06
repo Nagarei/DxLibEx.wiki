@@ -22,6 +22,10 @@
 
 定数は``constexpr``, ``static const``, ``enum``, ``enum class``があるがいずれも``dxle``名前空間ないしその下位の名前空間に入れる。大文字と数字と``_``のみを使用する
 
+## 型名
+
+小文字を使い、`_`で区切る
+
 ## cv-qualifier
 
 ### Reference
