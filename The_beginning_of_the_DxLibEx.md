@@ -1,5 +1,5 @@
 # DxLibEx成立の経緯
-http://hpcgi2.nifty.com/natupaji/aska.cgi
+http://dxlib.o.oo7.jp/cgi/aska/aska.cgi
 より。
 
 ## 要約
