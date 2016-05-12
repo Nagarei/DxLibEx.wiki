@@ -7,7 +7,8 @@
 - 使用・開発者
   - DXLIB_ROOT  
     DXLib(visual studio向け)をダウンロードして、  
-    `DxLib_VC/プロジェクトに追加すべきファイル_VC用`にあたるディレクトリ
+    _DxLib_VC/プロジェクトに追加すべきファイル_VC用_  
+    にあたるディレクトリ
 - 開発者のみ
   - BOOST_ROOT  
     boostフォルダがあるディレクトリ
