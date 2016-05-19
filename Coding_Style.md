@@ -32,13 +32,13 @@
 
 ## cv-qualifier
 
-### ポインター
+### Reference
+
+``const T& v``のように書く。
+
+### Pointer
 
 ``const T* v``のように書く。``T const * const * const``とかなる場合は考えない。(ポインタを使わない)
-
-### 参照
-
-``const T& v``のように書く。ポインターと同じように
 
 # 括弧
 
