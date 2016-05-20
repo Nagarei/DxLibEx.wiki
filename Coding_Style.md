@@ -40,9 +40,9 @@
 
 ``const T* v``のように書く。``T const * const * const``とかなる場合は考えない。(ポインタを使わない)
 
-# 括弧
+## 括弧
 
-## if,for,whileの括弧の位置
+### if,for,whileの括弧の位置
 
 ```cpp
 if (...) {
@@ -50,7 +50,7 @@ if (...) {
 }
 ```
 
-## 関数定義時の括弧の位置
+### 関数定義時の括弧の位置
 
 これは守れていないことも多い。
 
@@ -62,9 +62,9 @@ void f()
 void g(){}
 ```
 
-# return文
+## return文
 
-## std::move
+### std::move
 
 NRVOを阻害するので基本的には書かない。ただし戻り値がrvalue-referenceの場合を除く。
 
