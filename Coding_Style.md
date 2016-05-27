@@ -40,9 +40,9 @@
 
 ``const T* v``のように書く。``T const * const * const``とかなる場合は考えない。(ポインタを使わない)
 
-## 括弧
+# 括弧
 
-### if,for,whileの括弧の位置
+## if,for,whileの括弧の位置
 
 ```cpp
 if (...) {
@@ -50,7 +50,7 @@ if (...) {
 }
 ```
 
-### 関数定義時の括弧の位置
+## 関数定義時の括弧の位置
 
 これは守れていないことも多い。
 
@@ -67,6 +67,31 @@ void g(){}
 ### std::move
 
 NRVOを阻害するので基本的には書かない。ただし戻り値がrvalue-referenceの場合を除く。
+
+## 関数宣言の後ろのconstやnoexcept
+
+```cpp
+	DXLE_CONSTEXPR to static_cast_if(from&& n)
+		DXLE_NOEXCEPT_IF_EXPR((
+			dxle::detail::static_cast_if_helper<to, from, do_cast>()(
+				std::move(std::declval<from>()))))
+ 	{
+ 		return dxle::detail::static_cast_if_helper<from, to, do_cast>()(std::move(n));
+ 	}
+```
+ではなく
+```cpp
+	DXLE_CONSTEXPR to static_cast_if(from&& n)
+		DXLE_NOEXCEPT_IF_EXPR((
+			dxle::detail::static_cast_if_helper<to, from, do_cast>()(
+				std::move(std::declval<from>())
+			)
+		))
+ 	{
+ 		return dxle::detail::static_cast_if_helper<from, to, do_cast>()(std::move(n));
+ 	}
+```
+のようにする
 
 # C++のテクニック
 
